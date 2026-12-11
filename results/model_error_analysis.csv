@@ -1,0 +1,17 @@
+"Model","Classification","n","Proportion"
+"Deep Neural Network","False Negative",13,0.0204724409448819
+"Deep Neural Network","False Positive",20,0.031496062992126
+"Deep Neural Network","True Negative",511,0.804724409448819
+"Deep Neural Network","True Positive",91,0.143307086614173
+"Logistic Regression","False Negative",19,0.0299212598425197
+"Logistic Regression","False Positive",66,0.103937007874016
+"Logistic Regression","True Negative",465,0.732283464566929
+"Logistic Regression","True Positive",85,0.133858267716535
+"Random Forest","False Negative",8,0.0125984251968504
+"Random Forest","False Positive",27,0.0425196850393701
+"Random Forest","True Negative",504,0.793700787401575
+"Random Forest","True Positive",96,0.151181102362205
+"Support Vector Machine","False Negative",11,0.0173228346456693
+"Support Vector Machine","False Positive",16,0.0251968503937008
+"Support Vector Machine","True Negative",515,0.811023622047244
+"Support Vector Machine","True Positive",93,0.146456692913386

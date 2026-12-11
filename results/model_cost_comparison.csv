@@ -1,0 +1,21 @@
+"Model","FP","FN","FN_Cost","FP_Cost","Total_Cost","Average_Cost"
+"Deep Neural Network",20,13,1,1,33,0.0519685039370079
+"Deep Neural Network",20,13,2,1,46,0.0724409448818898
+"Deep Neural Network",20,13,5,1,85,0.133858267716535
+"Deep Neural Network",20,13,10,1,150,0.236220472440945
+"Deep Neural Network",20,13,20,1,280,0.440944881889764
+"Logistic Regression",66,19,1,1,85,0.133858267716535
+"Logistic Regression",66,19,2,1,104,0.163779527559055
+"Logistic Regression",66,19,5,1,161,0.253543307086614
+"Logistic Regression",66,19,10,1,256,0.403149606299213
+"Logistic Regression",66,19,20,1,446,0.70236220472441
+"Random Forest",27,8,1,1,35,0.0551181102362205
+"Random Forest",27,8,2,1,43,0.0677165354330709
+"Random Forest",27,8,5,1,67,0.105511811023622
+"Random Forest",27,8,10,1,107,0.168503937007874
+"Random Forest",27,8,20,1,187,0.294488188976378
+"Support Vector Machine",16,11,1,1,27,0.0425196850393701
+"Support Vector Machine",16,11,2,1,38,0.0598425196850394
+"Support Vector Machine",16,11,5,1,71,0.111811023622047
+"Support Vector Machine",16,11,10,1,126,0.198425196850394
+"Support Vector Machine",16,11,20,1,236,0.371653543307087

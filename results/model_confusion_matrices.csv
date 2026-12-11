@@ -1,0 +1,17 @@
+"Model","Actual","Predicted_Optimised","Count","Proportion"
+"Deep Neural Network","No","No",511,0.962335216572505
+"Deep Neural Network","No","Yes",20,0.0376647834274953
+"Deep Neural Network","Yes","No",13,0.125
+"Deep Neural Network","Yes","Yes",91,0.875
+"Logistic Regression","No","No",465,0.875706214689266
+"Logistic Regression","No","Yes",66,0.124293785310734
+"Logistic Regression","Yes","No",19,0.182692307692308
+"Logistic Regression","Yes","Yes",85,0.817307692307692
+"Random Forest","No","No",504,0.949152542372881
+"Random Forest","No","Yes",27,0.0508474576271186
+"Random Forest","Yes","No",8,0.0769230769230769
+"Random Forest","Yes","Yes",96,0.923076923076923
+"Support Vector Machine","No","No",515,0.969868173258004
+"Support Vector Machine","No","Yes",16,0.0301318267419962
+"Support Vector Machine","Yes","No",11,0.105769230769231
+"Support Vector Machine","Yes","Yes",93,0.894230769230769
